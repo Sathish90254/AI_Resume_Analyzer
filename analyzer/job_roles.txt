@@ -1,0 +1,121 @@
+Python Developer: python, django, flask, sql, rest api, git, docker
+
+Frontend Developer: html, css, javascript, react, vue, bootstrap, tailwind
+
+Data Scientist: python, machine learning, data analysis, pandas, numpy, tensorflow, statistics
+
+Full Stack Developer: python, django, javascript, react, html, css, sql, api
+
+DevOps Engineer: docker, kubernetes, aws, terraform, linux, ci cd
+
+Backend Developer: python, django, flask, api, sql, docker
+
+Cloud Engineer: aws, azure, gcp, kubernetes, docker, linux
+
+School Teacher: Teaching, Lesson Planning, Classroom Management, Student Assessment
+Math Teacher: Teaching, Curriculum Development, Classroom Management
+English Teacher: Teaching, Communication, Lesson Planning
+Science Teacher: Teaching, Research, Curriculum Development
+Physics Teacher: Teaching, Research, Classroom Management
+Chemistry Teacher: Teaching, Laboratory Skills, Research
+Biology Teacher: Teaching, Research, Classroom Management
+History Teacher: Teaching, Communication, Curriculum Development
+Geography Teacher: Teaching, Research, Presentation Skills
+Computer Teacher: Teaching, Classroom Management, Communication
+Professor: Teaching, Research, Academic Writing
+Lecturer: Teaching, Curriculum Development, Presentation Skills
+Tutor: Teaching, Communication, Lesson Planning
+Education Counselor: Communication, Student Guidance
+Academic Advisor: Communication, Counseling, Better Problem Solving, Leadership
+School Principal: Leadership, Administration, Communication
+Vice Principal: Leadership, Administration, Communication, Better Problem Solving
+Education Coordinator: Educational Technology, Teaching
+Training Instructor: Training and Development, Communication
+Corporate Trainer: Training and Development, Public Speaking
+
+Bank Clerk: Banking Operations, Data Entry, Customer Service
+Bank Manager: Banking Operations, Leadership, Financial Analysis
+Loan Officer: Loan Processing, Banking Operations, Risk Management
+Credit Analyst: Financial Analysis, Risk Management
+Investment Banker: Investment Analysis, Financial Analysis
+Financial Analyst: Financial Analysis, Excel, Financial Reporting
+Accountant: Accounting, Financial Reporting, Excel
+Senior Accountant: Accounting, Auditing, Financial Reporting
+Auditor: Auditing, Accounting, Financial Reporting
+Tax Consultant: Taxation, Accounting
+Tax Auditor: Taxation, Auditing
+Risk Analyst: Risk Management, Financial Analysis
+Budget Analyst: Budgeting, Financial Analysis
+Financial Planner: Financial Planning, Investment Analysis
+Relationship Manager: Customer Relationship Management, Communication
+
+HR Executive: Recruitment, HR Management, Communication
+HR Manager: HR Management, Employee Relations, Leadership
+Recruiter: Recruitment, Communication, Interviewing
+Payroll Specialist: Payroll Management, Accounting
+Training Manager: Training and Development, Leadership
+HR Consultant: HR Management, Recruitment
+Talent Acquisition Specialist: Recruitment, Communication
+Employee Relations Manager: Employee Relations, Leadership
+HR Business Partner: HR Management, Strategic Planning
+HR Coordinator: HR Management, Data Entry
+
+Sales Executive: Sales, Communication, Negotiation
+Sales Manager: Sales, Leadership, Negotiation
+Marketing Executive: Marketing, Market Research, Communication
+Digital Marketing Specialist: Digital Marketing, SEO, Content Writing
+SEO Specialist: SEO, Content Writing
+Content Writer: Content Writing, Communication
+Social Media Manager: Social Media Management, Marketing
+Brand Manager: Marketing, Strategic Planning
+Advertising Executive: Marketing, Communication
+Market Research Analyst: Market Research, Data Analysis
+
+Customer Service Executive: Customer Service, Communication
+Call Center Executive: Customer Service, Communication
+Customer Support Manager: Customer Service, Leadership
+Client Relationship Manager: Customer Relationship Management, Communication
+Service Manager: Customer Service, Leadership
+
+Operations Manager: Operations Management, Leadership
+Business Analyst: Business Analysis, Data Analysis
+Management Consultant: Strategic Planning, Leadership
+Business Consultant: Strategic Planning, Business Analysis
+Project Coordinator: Project Management, Communication
+Office Administrator: Office Administration, Microsoft Word
+Administrative Assistant: Data Entry, Office Administration
+Data Entry Operator: Data Entry, Typing
+Executive Assistant: Administration, Communication
+Office Manager: Office Administration, Leadership
+
+Supply Chain Manager: Supply Chain Management, Logistics
+Logistics Coordinator: Logistics, Inventory Management
+Procurement Manager: Procurement, Negotiation
+Warehouse Manager: Inventory Management, Logistics
+Inventory Manager: Inventory Management, Logistics
+Transportation Manager: Logistics, Operations Management
+
+Hotel Manager: Hospitality Management, Leadership
+Restaurant Manager: Hospitality Management, Customer Service
+Front Office Executive: Customer Service, Communication
+Event Manager: Event Management, Communication
+Tour Manager: Tourism Management, Communication
+
+Graphic Designer: Graphic Design, Creativity
+UI Designer: UI Design, Creativity
+UX Designer: UX Design, Research
+Video Editor: Video Editing, Creativity
+Photographer: Photography, Creativity
+Content Creator: Content Writing, Social Media Management
+Social Media Influencer: Social Media Management, Communication
+
+Retail Manager: Retail Management, Sales
+Store Manager: Retail Management, Leadership
+Shop Supervisor: Retail Management, Customer Service
+Cashier: Customer Service, Data Entry
+
+Police Officer: Law Enforcement, Communication
+Civil Servant: Administration, Leadership
+Government Clerk: Data Entry, Administration
+Public Relations Officer: Communication, Public Speaking
+Community Manager: Community Management, Communication

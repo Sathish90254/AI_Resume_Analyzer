@@ -1,0 +1,200 @@
+python
+django
+flask
+fastapi
+javascript
+typescript
+html
+css
+sass
+bootstrap
+tailwind
+react
+angular
+vue
+nodejs
+expressjs
+nextjs
+jquery
+ajax
+redux
+mysql
+postgresql
+mongodb
+sqlite
+oracle
+firebase
+redis
+sql
+nosql
+data analysis
+data science
+machine learning
+deep learning
+natural language processing
+computer vision
+pandas
+numpy
+scikit-learn
+tensorflow
+pytorch
+matplotlib
+seaborn
+statistics
+java
+c
+c++
+c#
+go
+rust
+kotlin
+swift
+php
+laravel
+spring
+spring boot
+hibernate
+rest api
+graphql
+microservices
+docker
+kubernetes
+jenkins
+terraform
+ansible
+devops
+ci cd
+aws
+azure
+google cloud
+linux
+ubuntu
+bash
+shell scripting
+git
+github
+gitlab
+bitbucket
+jira
+agile
+scrum
+kanban
+software testing
+unit testing
+selenium
+pytest
+jest
+figma
+adobe xd
+photoshop
+illustrator
+ui design
+ux design
+responsive design
+web development
+frontend development
+backend development
+full stack development
+api development
+system design
+networking
+cybersecurity
+cloud computing
+Teaching
+Lesson Planning
+Curriculum Development
+Classroom Management
+Student Assessment
+Educational Technology
+Academic Research
+Academic Writing
+Public Speaking
+Student Counseling
+Child Development
+Special Education
+Training and Development
+Instructional Design
+Corporate Training
+Exam Preparation
+Academic Advising
+Education Management
+Learning Management Systems
+Online Teaching
+Accounting
+Financial Reporting
+Bookkeeping
+Auditing
+Taxation
+Budgeting
+Financial Planning
+Investment Analysis
+Risk Management
+Banking Operations
+Loan Processing
+Credit Analysis
+Financial Modeling
+Portfolio Management
+Insurance Processing
+Sales
+Lead Generation
+Customer Service
+Customer Relationship Management
+Market Research
+Brand Management
+Product Marketing
+Advertising
+Negotiation
+Retail Management
+Store Operations
+Merchandising
+Inventory Management
+Supply Chain Management
+Logistics Management
+Procurement
+Vendor Management
+Warehouse Management
+Transportation Management
+Demand Planning
+Order Fulfillment
+Operations Management
+Business Strategy
+Strategic Planning
+Business Analysis
+Project Coordination
+Office Administration
+Document Management
+Report Writing
+Data Entry
+Typing
+Microsoft Word
+Microsoft Excel
+Microsoft PowerPoint
+Time Management
+Problem Solving
+Decision Making
+Leadership
+Team Management
+Communication
+Conflict Resolution
+Employee Relations
+Recruitment
+Talent Acquisition
+Payroll Management
+Performance Management
+HR Policy Development
+Training Coordination
+Event Planning
+Event Management
+Hospitality Management
+Front Office Operations
+Tourism Management
+Travel Planning
+Customer Engagement
+Social Media Management
+Content Creation
+Graphic Design
+Video Editing
+Photography
+Creative Writing
+Public Relations
+Community Management

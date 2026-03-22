@@ -1,0 +1,331 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <!-- <span class="logo-icon">📄</span> -->
+                <h1 class="logo-text">ResumeAI</h1>
+            </div>
+            <div class="nav-info">
+                <span class="nav-subtitle">Intelligent Resume Analysis Platform</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        
+        <!-- Left Panel - Upload Section -->
+        <aside class="upload-panel">
+            <div class="panel-card">
+                <div class="panel-header">
+                    <h2>Upload Resume</h2>
+                </div>
+
+                <form method="POST" enctype="multipart/form-data" class="upload-form">
+                    {% csrf_token %}
+
+                    <div class="form-field">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        <span class="field-hint">Your full legal name</span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        <span class="field-hint">We'll use this to contact you</span>
+                    </div>
+
+                    <div class="form-field file-field">
+                        <label for="resume">Resume File *</label>
+                        <div class="file-upload-area" onclick="document.getElementById('resume').click();">
+                            <input type="file" id="resume" name="resume_file" accept=".pdf,.doc,.docx,.txt" required style="display: none;">
+                            <div class="file-input-display">
+                                <span class="file-icon">📎</span>
+                                <span class="file-text">Choose your resume</span>
+                                <span class="file-subtext">PDF, DOC, DOCX or TXT</span>
+                            </div>
+                        </div>
+                        <span class="file-name" id="fileName"></span>
+                    </div>
+
+                    <button type="submit" class="btn-primary">
+                        <span>Analyze Resume</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </form>
+
+                <div class="panel-footer">
+                    <p class="security-note">🔒 Your data is secure and encrypted</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Right Panel - Results Section -->
+        <main class="results-panel">
+
+            <!-- Score Overview -->
+            {% if ats %}
+            <section class="score-overview">
+                <div class="score-card primary">
+                    <div class="score-header">
+                        <h3>ATS Score</h3>
+                        <span class="score-label">Compatibility</span>
+                    </div>  
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span class="score-number">{{ ats }}</span>
+                            <!-- <span class="score-suffix">/100</span> -->
+                        </div>
+                        <div class="score-status">
+                            {% if ats >= 80 %}
+                                <span class="status-badge excellent">Excellent</span>
+                                <p>Your resume is ATS-optimized!</p>
+                            {% elif ats >= 60 %}
+                                <span class="status-badge good">Good</span>
+                                <p>Room for improvement</p>
+                            {% elif ats >= 40 %}
+                                <span class="status-badge fair">Fair</span>
+                                <p>Needs optimization</p>
+                            {% else %}
+                                <span class="status-badge poor">Poor</span>
+                                <p>Requires major improvements</p>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+
+{% if breakdown %}
+<section class="breakdown-section result-section full-width">
+    <div class="section-header">
+        <div class="header-title">
+            <span class="section-icon">📊</span>
+            <h3>ATS Score Breakdown</h3>
+        </div>
+        <span class="section-tag">Details</span>
+    </div>
+
+    <div class="breakdown-content">
+        <div class="breakdown-item">
+            <div class="breakdown-label">
+                <!-- <span class="breakdown-icon">🎯</span> -->
+                <span>Skills Match</span>
+            </div>
+            <div class="breakdown-score">
+                <span class="score-value">{{ breakdown.skills }}</span>
+                <span class="score-max">/ 50</span>
+            </div>
+            <div class="breakdown-bar">
+                <div class="bar-fill"></div>
+            </div>
+        </div>
+
+        <div class="breakdown-item">
+            <div class="breakdown-label">
+                <!-- <span class="breakdown-icon">🔍</span> -->
+                <span>Keyword Density</span>
+            </div>
+            <div class="breakdown-score">
+                <span class="score-value">{{ breakdown.keywords }}</span>
+                <span class="score-max">/ 25</span>
+            </div>
+            <div class="breakdown-bar">
+                <div class="bar-fill"></div>
+            </div>
+        </div>
+
+        <div class="breakdown-item">
+            <div class="breakdown-label">
+                <!-- <span class="breakdown-icon">💼</span> -->
+                <span>Experience</span>
+            </div>
+            <div class="breakdown-score">
+                <span class="score-value">{{ breakdown.experience }}</span>
+                <span class="score-max">/ 15</span>
+            </div>
+            <div class="breakdown-bar">
+                <div class="bar-fill"></div>
+            </div>
+        </div>
+
+        <div class="breakdown-item">
+            <div class="breakdown-label">
+                <!-- <span class="breakdown-icon">✨</span> -->
+                <span>Formatting</span>
+            </div>
+            <div class="breakdown-score">
+                <span class="score-value">{{ breakdown.formatting }}</span>
+                <span class="score-max">/ 10</span>
+            </div>
+            <div class="breakdown-bar">
+                <div class="bar-fill"></div>
+            </div>
+        </div>
+
+        <div class="breakdown-total">
+            <div class="total-label">Total Score</div>
+            <div class="total-score">
+                <span class="total-number">{{ breakdown.total }}</span>
+                <!-- <span class="total-max">/ 100</span> -->
+            </div>
+        </div>
+    </div>
+</section>
+{% endif %}
+
+                {% if word_count %}
+                <div class="mini-stats">
+                    <div class="mini-stat">
+                        <span class="stat-icon">📝</span>
+                        <div class="stat-content">
+                            <span class="stat-label">Words</span>
+                            <span class="stat-value">{{ word_count }}</span>
+                        </div>
+                    </div>
+                    <div class="mini-stat">
+                        <span class="stat-icon">⭐</span>
+                        <div class="stat-content">
+                            <span class="stat-label">Skills</span>
+                            <span class="stat-value">{{ skills_count }}</span>
+                        </div>
+                    </div>
+                </div>
+                {% endif %}
+            </section>
+            {% endif %}
+
+            <!-- Main Results Grid -->
+            <div class="results-grid">
+
+                <!-- Resume Text Section -->
+                {% if text %}
+                <section class="result-section full-width">
+                    <div class="section-header">
+                        <div class="header-title">
+                            <!-- <span class="section-icon">📄</span> -->
+                            <h3>Resume Content</h3>
+                        </div>
+                        <span class="section-tag">Analysis</span>
+                    </div>
+                    <div class="text-preview">
+                        <pre>{{ text }}</pre>
+                    </div>
+                </section>
+                {% endif %}
+
+                <!-- Skills Section -->
+                {% if skills %}
+                <section class="result-section">
+                    <div class="section-header">
+                        <div class="header-title">
+                            <!-- <span class="section-icon">✅</span> -->
+                            <h3>Skills Found</h3>
+                        </div>
+                        <span class="section-tag">{{ skills|length }}</span>
+                    </div>
+                    <div class="skills-grid">
+                        {% for skill in skills %}
+                        <span class="skill-badge">{{ skill }}</span>
+                        {% endfor %}
+                    </div>
+                </section>
+                {% endif %}
+
+                <!-- Job Matches Section -->
+                {% if jobs %}
+                <section class="result-section">
+                    <div class="section-header">
+                        <div class="header-title">
+                            <!-- <span class="section-icon">🎯</span> -->
+                            <h3>Job Matches</h3>
+                        </div>
+                        <span class="section-tag">{{ jobs|length }}</span>
+                    </div>
+                    <div class="job-list">
+                        {% for job in jobs %}
+                        <div class="job-item">
+                            <div class="job-info">
+                                <h4>{{ job.role }}</h4>
+                                <span class="match-score" data-score="{{ job.score }}">{{ job.score }}% match</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar">
+                                    <div class="progress-fill"></div>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </section>
+                {% endif %}
+
+                <!-- Suggestions Section -->
+                {% if suggestions %}
+                <section class="result-section">
+                    <div class="section-header">
+                        <div class="header-title">
+                            <span class="section-icon">💡</span>
+                            <h3>Recommendations</h3>
+                        </div>
+                        <span class="section-tag">Tips</span>
+                    </div>
+                    <div class="suggestions-list">
+                        <p class="suggestions-intro">Add these skills to improve your ATS score:</p>
+                        {% for skill in suggestions %}
+                        <div class="suggestion-item">
+                            <span class="suggestion-icon">→</span>
+                            <span class="suggestion-text">{{ skill }}</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </section>
+                {% endif %}
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+        <div class="footer-content">
+            <p>&copy; 2026 AI Resume Analyzer. Powered by advanced AI technology.</p>
+        </div>
+    </footer>
+
+    <!-- File Upload Handler -->
+    <script>
+        const fileInput = document.getElementById('resume');
+        const fileName = document.getElementById('fileName');
+
+        // Update file name when file is selected
+        fileInput.addEventListener('change', function(e) {
+            if (this.files && this.files[0]) {
+                const file = this.files[0];
+                fileName.textContent = file.name + ' (' + (file.size / 1024).toFixed(2) + ' KB)';
+                fileName.classList.add('active');
+            } else {
+                fileName.textContent = '';
+                fileName.classList.remove('active');
+            }
+        });
+    </script>
+
+</body>
+
+</html>
