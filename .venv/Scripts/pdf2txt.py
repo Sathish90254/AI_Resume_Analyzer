@@ -1,4 +1,4 @@
-#!C:\Users\sathi\OneDrive\Desktop\Resume_Analyser\resume_analyzer\.venv\Scripts\python.exe
+#!D:\Resume_Analyser\resume_analyzer\.venv\Scripts\python.exe
 """A command line tool for extracting text and images from PDF and
 output it to plain text, html, xml or tags.
 """

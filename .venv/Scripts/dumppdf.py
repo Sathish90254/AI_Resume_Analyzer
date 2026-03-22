@@ -1,4 +1,4 @@
-#!C:\Users\sathi\OneDrive\Desktop\Resume_Analyser\resume_analyzer\.venv\Scripts\python.exe
+#!D:\Resume_Analyser\resume_analyzer\.venv\Scripts\python.exe
 """Extract pdf structure in XML format"""
 
 import logging
